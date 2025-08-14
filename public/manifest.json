@@ -1,0 +1,8 @@
+{
+  "short_name": "hsgb1704",
+  "name": "Dynamic Form Builder",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

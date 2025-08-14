@@ -1,0 +1,17 @@
+.header {
+  text-align: center;
+  padding: 20px 0;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  border-radius: 0 0 15px 15px;
+}
+
+.title {
+  color: #fff;
+  text-align: center;
+  font-family: "Kaisei HarunoUmi", serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 10px 0 0 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
